@@ -22,5 +22,12 @@ namespace CoreApisWithGlobalDBForjenkins.Controllers
         {
             return db.TblstudentDetails.Find(id);
         }
+        [HttpPost("add-student")]
+        public TblstudentDetail addStudent(TblstudentDetail s)
+        {
+            db.TblstudentDetails.Add(s);
+            db.SaveChanges();
+            return s;
+        }
     }
 }

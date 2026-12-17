@@ -15,5 +15,7 @@
     </PackageReference>
     <PackageReference Include="Scalar.AspNetCore" Version="3.5.0" />
   </ItemGroup>
-
+  <ItemGroup>
+	<InternalsVisibleTo Include="UnitTestingForApis"></InternalsVisibleTo>
+  </ItemGroup>
 </Project>

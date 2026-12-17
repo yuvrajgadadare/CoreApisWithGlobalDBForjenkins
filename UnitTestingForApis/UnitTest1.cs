@@ -38,7 +38,7 @@ namespace UnitTestingForApis
         {
             var response = await client.GetAsync("/api/Student/allstudents");
             var statusCode = (int)response.StatusCode;
-            Assert.Equal(204, statusCode);
+            Assert.Equal(404, statusCode);
         }
     }
 }

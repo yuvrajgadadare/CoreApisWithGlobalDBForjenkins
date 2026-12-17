@@ -21,8 +21,8 @@ pipeline {
         }
         stage("Test") {
             steps {
-                // bat "dotnet test --no-restore --configuration Release"
-                echo "This is Testing Stage. Now it is skipped."
+                bat "dotnet test --no-restore --configuration Release"
+                 //echo "This is Testing Stage. Now it is skipped."
             }
         }
         stage("Publish") {

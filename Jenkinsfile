@@ -33,10 +33,10 @@ pipeline {
         stage("Deployment") {
            steps {
                 bat '''
-                        if exist "C:\\inetpub\\wwwroot\\webapis" rmdir /q /s "C:\\inetpub\\wwwroot\\webapis" 
-                        mkdir "C:\\inetpub\\wwwroot\\webapis"
+                        if exist "C:\\inetpub\\wwwroot\\coreapiswithtesting" rmdir /q /s "C:\\inetpub\\wwwroot\\coreapiswithtesting" 
+                        mkdir "C:\\inetpub\\wwwroot\\coreapiswithtesting"
                     '''
-                bat "C:\\Windows\\System32\\xcopy.exe /E /Y /I publish\\* C:\\inetpub\\wwwroot\\webapis\\"    
+                bat "C:\\Windows\\System32\\xcopy.exe /E /Y /I publish\\* C:\\inetpub\\wwwroot\\coreapiswithtesting\\"    
            }
         }
 
